@@ -1,0 +1,10 @@
+node_modules/
+lib/
+*.log
+.DS_Store
+.idea/
+.omc
+.vscode/*
+!.vscode/settings.json
+dist/
+coverage/
